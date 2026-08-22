@@ -1,86 +1,68 @@
-# Power BI Dashboard Collection
+# Rahul Dagar — Power BI & Data Analytics Portfolio
 
-## Overview
+Five end-to-end Power BI projects spanning sports, workforce, and public-health analysis. Each case study includes the working PBIX, real report captures, analytical scope, and verified implementation details.
 
-This repository contains multiple Power BI dashboards developed for data analysis and visualization purposes. These dashboards demonstrate the use of Power BI, DAX, data modeling, and interactive reporting techniques across different domains.
+## Featured Projects
 
-## Dashboards Included
+### 1. IPL Performance Analysis (2008–2024)
 
-### 1. Sachin Tendulkar Performance Dashboard
+**League overview → season analysis → player performance**
 
-This dashboard provides insights into Sachin Tendulkar's cricket career statistics.
+Three connected report pages use year, batter, and bowler context to examine match outcomes, title winners, venues, boundaries, strike rate, runs, and wickets.
 
-**Key Highlights**
+![IPL overview](ipl-analysis/screenshots/ipl-overview.png)
 
-* Career runs analysis
-* Match performance overview
-* Centuries and half-centuries
-* Batting statistics visualization
-* Interactive performance tracking
+[View case study](ipl-analysis/README.md) · [Download PBIX](ipl-analysis/ipl-analysis-dashboard.pbix)
 
----
+### 2. Sachin Tendulkar Career Analysis
 
-### 2. COVID-19 Analytics Dashboard
+**ODI and Test career paths across six pages**
 
-This dashboard analyzes COVID-19 data through interactive visualizations and KPIs.
+Career summaries, yearly run trends, ground performance, and centuries by opposition are separated by format for clearer comparison.
 
-**Key Highlights**
+![Sachin ODI dashboard](sachin-tendulkar-analysis/screenshots/odi-dashboard.png)
 
-* Total cases, recoveries, and deaths
-* Region-wise analysis
-* Trend monitoring
-* Comparative visualizations
-* Pandemic insights dashboard
+[View case study](sachin-tendulkar-analysis/README.md) · [Download PBIX](sachin-tendulkar-analysis/sachin-tendulkar-analysis-dashboard.pbix)
 
----
+### 3. Olympics Participation & Medal Analysis
 
-### 3. HR Analytics Dashboard
+**Historical participation and medal distribution**
 
-This dashboard focuses on workforce and employee analytics.
+A year-driven view of sports, participants, gender distribution, medal types, and leading countries.
 
-**Key Highlights**
+![Olympics dashboard](olympics-analysis/screenshots/olympics-dashboard.png)
 
-* Employee attrition analysis
-* Workforce distribution
-* Department-wise insights
-* Employee demographics
-* HR performance metrics
+[View case study](olympics-analysis/README.md) · [Download PBIX](olympics-analysis/olympics-analysis-dashboard.pbix)
 
----
+### 4. HR Analytics Dashboard
 
-### 4. Olympics Analytics Dashboard
+**Workforce composition and income analysis**
 
-This dashboard provides insights into Olympic Games data.
+Department and employment-status filters support employee, age, gender, marital-status, and monthly-income analysis.
 
-**Key Highlights**
+![HR dashboard](hr-analytics-dashboard/screenshots/hr-dashboard-all-departments-present.png)
 
-* Medal tally analysis
-* Country-wise performance
-* Athlete statistics
-* Sports category insights
-* Interactive Olympic data visualization
+[View case study](hr-analytics-dashboard/README.md) · [Download PBIX](hr-analytics-dashboard/hr-analytics-dashboard.pbix)
 
----
+### 5. COVID-19 Trend Analysis — India
 
-## Tools & Technologies
+**Historical state-level cases and monthly trends**
 
-* Power BI
-* DAX
-* Data Modeling
-* Data Visualization
-* Interactive Dashboards
+KPI cards and comparative charts cover confirmed, active, recovered, and death outcomes in the report's historical data window.
 
+![COVID-19 dashboard](covid-19-analysis/screenshots/covid-dashboard-overview.png)
 
-## Dashboard Previews
+[View case study](covid-19-analysis/README.md) · [Download PBIX](covid-19-analysis/covid-19-analysis-dashboard.pbix)
 
-This repository contains dashboard screenshots demonstrating report layouts, KPIs, visualizations, and interactive analytics capabilities.
+## Power BI Skills Demonstrated
 
-## Skills Demonstrated
+- DAX measures and filter-context-aware KPIs
+- Slicers, report filters, buttons, and page navigation
+- Card, table, bar, column, line, donut, and pie visuals
+- Multi-page analytical storytelling
+- Sports, workforce, and public-health reporting
+- PBIX packaging and GitHub case-study documentation
 
-* Data Visualization
-* Business Intelligence
-* Dashboard Design
-* KPI Reporting
-* DAX Calculations
-* Data Analysis
-* Power BI Development
+## Review the Work
+
+The repository contains no public Power BI Service links. View the screenshots on GitHub, then download a PBIX and open it in Microsoft Power BI Desktop to inspect measures, filters, interactions, and report pages.
